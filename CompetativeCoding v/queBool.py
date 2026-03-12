@@ -1,0 +1,5 @@
+print(bool(True))
+print(bool(0))
+print(bool(15))
+print(bool(0))
+print(bool(False))
